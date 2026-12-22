@@ -1,2 +1,48 @@
+<div align="center">
+
 # huescape
-a curated collection of dreamy gradient wallpapers for every mood
+
+### a little color for every mood.
+
+a curated collection of soft, colorful,
+and dreamy gradient wallpapers.
+
+</div>
+
+---
+
+## ✦ about
+
+huescape is a growing collection of minimal
+gradient wallpapers inspired by everyday colors,
+quiet moments, and little things.
+
+from creamy pastels to deep celestial tones,
+there's a hue for every mood.
+
+## ✦ collections
+
+| collection | aesthetic |
+|---|---|
+| creamy | soft, warm & delicate |
+| coastal | airy, cool & refreshing |
+| celestial | dreamy, muted & ethereal |
+| botanical | earthy, natural & calming |
+| vibrant | colorful, playful & nostalgic |
+
+## ✦ downloads
+
+browse the `wallpapers/` directory to
+find your favorite gradient.
+
+## ✦ credits
+
+created with love ♡
+
+---
+
+<div align="center">
+
+made for the little moments.
+
+</div>
