@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="previews/creamsicle.png" alt="huescape banner" width="650">
+<img src="preview/creamsicle.png" alt="huescape banner" width="650">
 
 # huescape
 
