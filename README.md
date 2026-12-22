@@ -38,7 +38,7 @@ find your favorite gradient.
 
 ## ✦ credits
 
-created with love ♡
+created by @twoenkai using colorffy.com
 
 ---
 
