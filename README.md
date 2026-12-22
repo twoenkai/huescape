@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="previews/creamsicle.png" alt="huescape gradient wallpaper" width="100%">
+
 # huescape
 
 ### a little color for every mood.
@@ -14,8 +16,7 @@ and dreamy gradient wallpapers.
 ## ✦ about
 
 huescape is a growing collection of minimal
-gradient wallpapers inspired by everyday colors,
-quiet moments, and little things.
+gradient wallpapers.
 
 from creamy pastels to deep celestial tones,
 there's a hue for every mood.
@@ -24,11 +25,11 @@ there's a hue for every mood.
 
 | collection | aesthetic |
 |---|---|
-| creamy | soft, warm & delicate |
-| coastal | airy, cool & refreshing |
-| celestial | dreamy, muted & ethereal |
-| botanical | earthy, natural & calming |
-| vibrant | colorful, playful & nostalgic |
+| 🍦 creamy | soft, warm & delicate |
+| 🐚 coastal | airy, cool & refreshing |
+| 🌙 celestial | dreamy, muted & ethereal |
+| 🌿 botanical | earthy, natural & calming |
+| 🍒 vibrant | colorful, playful & nostalgic |
 
 ## ✦ downloads
 
