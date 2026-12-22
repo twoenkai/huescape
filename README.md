@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="previews/creamsicle.png" alt="huescape gradient wallpaper" width="100%">
+<img src="preview/creamsicle.png" alt="huescape gradient wallpaper" width="100%">
 
 # huescape
 
